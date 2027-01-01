@@ -4,9 +4,9 @@ Stop tonight. Go on tomorrow.
 
 `/park` is a skill that saves a Claude Code session today, so that you can continue it tomorrow.
 
-[![The /park film: a car turns into its parking bay at night](media/loop.webp)](media/park.mp4)
+[![The /park film: a car turns into its parking bay at night](media/loop.webp)](https://raminmz66.github.io/session-relay/media/park.mp4)
 
-[Watch the film](media/park.mp4) (54 seconds, works without sound)
+[Watch the film](https://raminmz66.github.io/session-relay/media/park.mp4) (54 seconds, works without sound)
 
 You have three Claude Code sessions open and it is time to stop. Tomorrow you would have to find each folder again and explain where you were.
 
